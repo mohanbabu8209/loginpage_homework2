@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #bc3fe2 0%, #5583ff 100%);
+    font-family: sans-serif;
+}
+
+.login-card {
+    background: rgb(255, 255, 255);
+    padding: 100px;
+    border-radius: 15px;
+    display: flex; /* This puts image and form side-by-side */
+    gap: 100px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    /* Remove 'gap: 15px' if you have it here, 
+       it can sometimes interfere with margins */
+}
+
+/* This is the key: give the items at the top some breathing room */
+.login-form h2 {
+    margin: 0 0 20px 0;
+}
+.login-form .input-group, 
+.login-form button {
+    margin-bottom: 20px; 
+}
+
+/* This pushes the links to the bottom */
+.form-links {
+    margin-top: auto; 
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+input {
+    padding: 12px 40px; /* Note the 40px padding on the left to make room for the icon */
+    background-color: #e0e0e0; /* Change this to your desired color */
+    border: 1px solid #ddd;
+    border-radius: 20px; /* Makes the edges rounded like your image */
+    box-sizing: border-box;
+    max-width: 300px;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.input-group { position: relative; }
+.input-group i { position: absolute; left: 15px; top: 12px; color: #888; }
+
+
+button {
+    background-color: #28a745;
+    color: rgb(255, 255, 255);
+    padding: 12px;
+    border: none;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.form-links {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
